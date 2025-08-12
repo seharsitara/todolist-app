@@ -1,0 +1,118 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family:sans-serif ;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background-color:white;
+    padding: 10px;
+    
+}
+
+.todo-app{
+    width: 100%;
+    max-width: 600px;
+    background-color: blueviolet;
+    margin:100px auto 40px ;
+    padding: 30px 50px 70px;
+    border-radius: 20px;
+    
+}
+.todo-app h2{
+    font-size: 30px;
+    color: white;
+
+
+}
+.todo-app h2 img{
+    width: 30px
+}
+
+.search{
+     display: flex ;
+     align-items: center;
+     justify-content: space-between;
+     background-color: white;
+     border-radius: 30px;
+     padding-left: 20px;
+     margin-top: 20px;
+
+}
+ input{
+    width: 80%;
+    padding: 20px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    font-size: 17px;
+} 
+ button{
+    border: none;
+    outline: none;
+    background-color: yellowgreen;
+    color: white;
+    padding: 20px;
+    font-size: 25px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.list-container{
+    margin-top: 30px;
+}
+ul li{
+    list-style: none;
+    margin: 10px;
+    font-size: 20px;
+    padding: 12px 8px 12px 50px;
+    color: black;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+
+}
+
+ul li:before{
+   content: '';
+   position: absolute;
+   height: 23px;
+   width: 23px;
+   border-radius: 50%;
+   background-image: url(radio-button.png);
+   background-size: cover;
+   background-position: center;
+   top:12px;
+   left: 8px;
+
+}
+ul li.checked{
+color:black;
+text-decoration: line-through;
+
+}
+
+ul li.checked::before{
+    background-image: url(check-mark.png);
+}
+ 
+ul li span{
+    position: absolute;
+    right: 0;
+    top: 10px;
+    width: 40px;
+    height: 25px;
+    font-size: 22px;
+    color: rgb(60, 10, 107);
+    line-height: 25px;
+    text-align: center;
+
+
+}
+ul li span:hover{
+    background-color: rgb(171, 86, 251);
+    border-radius: 50px;
+}
+    
